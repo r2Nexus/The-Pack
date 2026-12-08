@@ -1,3 +1,17 @@
 {
-  
+  "THEPACK-THE_PACK.aromaPrinciple": "Lore",
+  "THEPACK-THE_PACK.banter.alive.endTurnPing": "Co-op hurry up end turn ping message",
+  "THEPACK-THE_PACK.banter.dead.endTurnPing": "...",
+  "THEPACK-THE_PACK.cardsModifierDescription": "Pack cards will now appear in rewards and shops.",
+  "THEPACK-THE_PACK.cardsModifierTitle": "Pack Cards",
+  "THEPACK-THE_PACK.description": "Character Selection\nScreen Description",
+  "THEPACK-THE_PACK.eventDeathPrevention": "Co-op survival line",
+  "THEPACK-THE_PACK.goldMonologue": "So shiny!!!",
+  "THEPACK-THE_PACK.possessiveAdjective": "their",
+  "THEPACK-THE_PACK.pronounObject": "they",
+  "THEPACK-THE_PACK.pronounPossessive": "theirs",
+  "THEPACK-THE_PACK.pronounSubject": "they",
+  "THEPACK-THE_PACK.title": "The Pack",
+  "THEPACK-THE_PACK.titleObject": "The Pack",
+  "THEPACK-THE_PACK.shortTitle": "Pack"
 }
