@@ -1,0 +1,32 @@
+bin/
+obj/
+packages/
+
+.idea/
+.vs/
+_ReSharper.Caches/
+riderModule.iml
+
+.godot/
+
+# Generated import metadata for artwork
+/ThePack/images/card_portraits/**/*.import
+/ThePack/images/relics/**/*.import
+/ThePack/images/potions/**/*.import
+/ThePack/images/powers/**/*.import
+
+# Generated UIDs for content classes
+/ThePackCode/Cards/**/*.uid
+/ThePackCode/Relics/**/*.uid
+/ThePackCode/Potions/**/*.uid
+/ThePackCode/Powers/**/*.uid
+
+local.props
+Directory.Build.props
+
+*.user
+*.suo
+*.log
+
+.DS_Store
+Thumbs.db
