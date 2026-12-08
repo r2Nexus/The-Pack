@@ -20,6 +20,8 @@ riderModule.iml
 /ThePackCode/Relics/**/*.uid
 /ThePackCode/Potions/**/*.uid
 /ThePackCode/Powers/**/*.uid
+/ThePackCode/Character/**/*.uid
+/ThePackCode/Extensions/**/*.uid
 
 local.props
 Directory.Build.props
@@ -30,3 +32,14 @@ Directory.Build.props
 
 .DS_Store
 Thumbs.db
+
+/ThePack/mod_image.png.import
+/ThePackCode/MainFile.cs.uid
+
+# Base character UI stuff, im just hard coding these since if we add anything im assuming we will need scenes
+/ThePack/images/charui/big_energy.png.import
+/ThePack/images/charui/char_select_char_name.png.import
+/ThePack/images/charui/char_select_char_name_locked.png.import
+/ThePack/images/charui/character_icon_char_name.png.import
+/ThePack/images/charui/map_marker_char_name.png.import
+/ThePack/images/charui/text_energy.png.import
