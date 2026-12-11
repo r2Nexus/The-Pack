@@ -6,5 +6,8 @@
   "THEPACK-COVER.title": "Cover",
 
   "THEPACK-SPINE.description": "#Deal {Damage:diff()} damage.\nIncrease the damage of ALL Spine cards by {Increase:diff()}.",
-  "THEPACK-SPINE.title": "Spine"
+  "THEPACK-SPINE.title": "Spine",
+
+  "THEPACK-RAVENOUS_GROWTH.description": "Transform any number of cards into Spine.",
+  "THEPACK-RAVENOUS_GROWTH.title": "Ravenous Growth"
 }
