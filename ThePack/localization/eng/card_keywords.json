@@ -1,3 +1,4 @@
 {
-  
+  "THEPACK-WARD.description": "#Gets played against a random target when you end your turn with unspent {energyPrefix:energyIcons(1)}.",
+  "THEPACK-WARD.title": "Ward"
 }

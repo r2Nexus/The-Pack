@@ -1,3 +1,7 @@
 {
-  
+  "THEPACK-TOTEM.description": "#Gain {Block:diff()} *Block.",
+  "THEPACK-TOTEM.title": "Totem",
+
+  "THEPACK-COVER.description": "#Gain {Block:diff()} *Block. Add *Totem to your *Hand.",
+  "THEPACK-COVER.title": "Cover"
 }

@@ -22,6 +22,7 @@ riderModule.iml
 /ThePackCode/Powers/**/*.uid
 /ThePackCode/Character/**/*.uid
 /ThePackCode/Extensions/**/*.uid
+/ThePackCode/SingletonModels/**/*.uid
 
 local.props
 Directory.Build.props
