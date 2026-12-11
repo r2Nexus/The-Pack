@@ -9,5 +9,8 @@
   "THEPACK-SPINE.title": "Spine",
 
   "THEPACK-RAVENOUS_GROWTH.description": "Transform any number of cards into Spine.",
-  "THEPACK-RAVENOUS_GROWTH.title": "Ravenous Growth"
+  "THEPACK-RAVENOUS_GROWTH.title": "Ravenous Growth",
+
+  "THEPACK-SPROUT_NECKLACE.description": "Gain {Energy:energyIcons()} next turn.",
+  "THEPACK-SPROUT_NECKLACE.title": "Sprout Necklace"
 }
