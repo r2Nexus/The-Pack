@@ -2,6 +2,9 @@
   "THEPACK-TOTEM.description": "#Gain {Block:diff()} *Block.",
   "THEPACK-TOTEM.title": "Totem",
 
-  "THEPACK-COVER.description": "#Gain {Block:diff()} *Block. Add *Totem to your *Hand.",
-  "THEPACK-COVER.title": "Cover"
+  "THEPACK-COVER.description": "#Gain {Block:diff()} *Block.\nAdd *Totem to your *Hand.",
+  "THEPACK-COVER.title": "Cover",
+
+  "THEPACK-SPINE.description": "#Deal {Damage:diff()} damage.\nIncrease the damage of ALL Spine cards by {Increase:diff()}.",
+  "THEPACK-SPINE.title": "Spine"
 }
