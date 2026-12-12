@@ -20,7 +20,7 @@
   "THEPACK-RUMINATE.description": "#Draw {Cards:diff()} cards.\nAdd *Sprout* *Necklace*{IfUpgraded:show:*+*|} to your *Hand*.",
   "THEPACK-RUMINATE.title": "Ruminate",
 
-  "THEPACK-TOKE.description": "Deal {Damage:diff()} damage.\nAdd *Blight*{IfUpgraded:show:*+*|} to your *Hand*.",
+  "THEPACK-TOKE.description": "#Deal {Damage:diff()} damage.\nAdd *Blight*{IfUpgraded:show:*+*|} to your *Hand*.",
   "THEPACK-TOKE.title": "Toke",
 
   "THEPACK-SAVAGERY.description": "#Deal {Damage:diff()} damage {CalculatedHits:diff()} times.\nHits an additional time for each *Ward* in your *Hand*.",
