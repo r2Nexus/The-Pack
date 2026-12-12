@@ -12,5 +12,8 @@
   "THEPACK-RAVENOUS_GROWTH.title": "Ravenous Growth",
 
   "THEPACK-SPROUT_NECKLACE.description": "Gain {Energy:energyIcons()} next turn.",
-  "THEPACK-SPROUT_NECKLACE.title": "Sprout Necklace"
+  "THEPACK-SPROUT_NECKLACE.title": "Sprout Necklace",
+
+  "THEPACK-BLIGHT.description": "#Apply {WeakPower:diff()} Weak.",
+  "THEPACK-BLIGHT.title": "Blight"
 }
