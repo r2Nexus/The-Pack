@@ -18,5 +18,8 @@
   "THEPACK-BLIGHT.title": "Blight",
 
   "THEPACK-RUMINATE.description": "#Draw {Cards:diff()} cards.\nAdd *Sprout* *Necklace*{IfUpgraded:show:*+*|} to your *Hand*.",
-  "THEPACK-RUMINATE.title": "Ruminate"
+  "THEPACK-RUMINATE.title": "Ruminate",
+
+  "THEPACK-TOKE.description": "Deal {Damage:diff()} damage.\nAdd *Blight*{IfUpgraded:show:*+*|} to your *Hand*.",
+  "THEPACK-TOKE.title": "Toke"
 }
