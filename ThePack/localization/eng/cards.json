@@ -15,5 +15,8 @@
   "THEPACK-SPROUT_NECKLACE.title": "Sprout Necklace",
 
   "THEPACK-BLIGHT.description": "#Apply {WeakPower:diff()} Weak.",
-  "THEPACK-BLIGHT.title": "Blight"
+  "THEPACK-BLIGHT.title": "Blight",
+
+  "THEPACK-RUMINATE.description": "#Draw {Cards:diff()} cards.\nAdd *Sprout* *Necklace*{IfUpgraded:show:*+*|} to your *Hand*.",
+  "THEPACK-RUMINATE.title": "Ruminate"
 }
