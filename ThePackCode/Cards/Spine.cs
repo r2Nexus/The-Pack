@@ -2,18 +2,21 @@
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.Models.CardPools;
 using MegaCrit.Sts2.Core.ValueProps;
 using ThePack.ThePackCode.Cards;
 using ThePack.ThePackCode.Character;
 
 namespace ThePack.ThePackCode.Cards;
+
+[Pool(typeof(TokenCardPool))]
 public class Spine() : ThePackCard(1, CardType.Attack,
-    CardRarity.Common, TargetType.AnyEnemy)
+    CardRarity.Token, TargetType.AnyEnemy)
 {
-    private const decimal BASE_DAMAGE = 4;
+    private const decimal BASE_DAMAGE = 5;
     private const decimal UPGRADE_DAMAGE = 2;
     
-    private const decimal BASE_INCREASE = 2;
+    private const decimal BASE_INCREASE = 3;
     private const decimal UPGRADE_INCREASE = 1;
     
     private decimal _extraDamage;
@@ -46,7 +49,7 @@ public class Spine() : ThePackCard(1, CardType.Attack,
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(UPGRADE_INCREASE);
+        DynamicVars.Damage.UpgradeValueBy(UPGRADE_DAMAGE);
         DynamicVars["Increase"].UpgradeValueBy(UPGRADE_INCREASE);
     }
 
