@@ -42,5 +42,8 @@
   "THEPACK-IMPALE.title": "Impale",
 
   "THEPACK-LAST_RESORT.description": "#Gain {Block:diff()} *Block.\nAdd *Scar* to your *Discard* *Pile*.",
-  "THEPACK-LAST_RESORT.title": "Last Resort"
+  "THEPACK-LAST_RESORT.title": "Last Resort",
+
+  "THEPACK-CONDEMN.description": "#Enemy loses {CondemnPower:diff()} *Strength* this turn.\nShuffle 2 *Blights* into your *Draw* *Pile*.",
+  "THEPACK-CONDEMN.title": "Condemn"
 }
