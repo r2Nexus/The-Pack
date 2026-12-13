@@ -36,5 +36,8 @@
   "THEPACK-SCAR.title": "Scar",
 
   "THEPACK-PUSH_FORWARD.description": "#Draw {Cards:diff()} cards.\nAdd *Scar* to your *Hand*.",
-  "THEPACK-PUSH_FORWARD.title": "Push Forward"
+  "THEPACK-PUSH_FORWARD.title": "Push Forward",
+
+  "THEPACK-IMPALE.description": "#Deal {Damage:diff()} damage.\nAdd *Spine*{IfUpgraded:show:*+*|} to your *Hand*.",
+  "THEPACK-IMPALE.title": "Impale"
 }
