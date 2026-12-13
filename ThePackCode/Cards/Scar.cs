@@ -1,8 +1,13 @@
 ﻿using BaseLib.Utils;
+using Godot;
+using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Helpers;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models.CardPools;
+using MegaCrit.Sts2.Core.Nodes.Rooms;
+using MegaCrit.Sts2.Core.Nodes.Vfx;
 using MegaCrit.Sts2.Core.ValueProps;
 using ThePack.ThePackCode.Cards;
 using ThePack.ThePackCode.Character;
@@ -33,7 +38,11 @@ public class Scar() : ThePackCard(0, CardType.Attack,
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
-        await CommonActions.CardAttack(this,play).Execute(choiceContext);
+        VfxCmd.PlayOnCreatureCenter(Owner.Creature, "vfx/vfx_bloody_impact");
+        var child = NScratchVfx.Create(Owner.Creature, false);
+        if (child != null)
+            NCombatRoom.Instance.CombatVfxContainer.AddChildSafely(child);
+        await CreatureCmd.Damage(choiceContext, Owner.Creature, DynamicVars.Damage, this, play);
     }
 
     protected override void OnUpgrade()

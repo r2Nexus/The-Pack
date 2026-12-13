@@ -39,5 +39,8 @@
   "THEPACK-PUSH_FORWARD.title": "Push Forward",
 
   "THEPACK-IMPALE.description": "#Deal {Damage:diff()} damage.\nAdd *Spine*{IfUpgraded:show:*+*|} to your *Hand*.",
-  "THEPACK-IMPALE.title": "Impale"
+  "THEPACK-IMPALE.title": "Impale",
+
+  "THEPACK-LAST_RESORT.description": "#Gain {Block:diff()} *Block.\nAdd *Scar* to your *Discard* *Pile*.",
+  "THEPACK-LAST_RESORT.title": "Last Resort"
 }
