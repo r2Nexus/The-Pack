@@ -30,5 +30,11 @@
   "THEPACK-EMPOWER.title": "Empower",
 
   "THEPACK-ECHOES.description": "#Your next *Ward* will be played an additional {IfUpgraded:show:X+1|X} times.",
-  "THEPACK-ECHOES.title": "Echoes"
+  "THEPACK-ECHOES.title": "Echoes",
+
+  "THEPACK-SCAR.description": "#Take {Damage:diff()} damage.",
+  "THEPACK-SCAR.title": "Scar",
+
+  "THEPACK-PUSH_FORWARD.description": "#Draw {Cards:diff()} cards.\nAdd *Scar* to your *Hand*.",
+  "THEPACK-PUSH_FORWARD.title": "Push Forward"
 }
