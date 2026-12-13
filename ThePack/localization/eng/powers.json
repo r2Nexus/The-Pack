@@ -1,3 +1,5 @@
 {
-  
+  "THEPACK-ECHO_POWER.description": "#Your next *Ward* will be played an additional time.",
+  "THEPACK-ECHO_POWER.smartDescription": "#Your next *Ward* will be played [blue]{Amount}[/blue] additional time{Amount:plural:|s}.",
+  "THEPACK-ECHO_POWER.title": "Echo"
 }
