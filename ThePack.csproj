@@ -62,7 +62,6 @@
     </ItemGroup>
 
     <ItemGroup>
-        <Folder Include="ThePack\images\card_portraits\big\"/>
         <Folder Include="ThePack\images\powers\big\"/>
         <Folder Include="ThePack\images\relics\big\"/>
         <Folder Include="ThePack\scenes\" />

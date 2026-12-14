@@ -1,8 +1,10 @@
 ﻿using BaseLib.Utils;
+using Godot;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models.CardPools;
+using MegaCrit.Sts2.Core.Nodes.Vfx;
 using MegaCrit.Sts2.Core.ValueProps;
 using ThePack.ThePackCode.Cards;
 using ThePack.ThePackCode.Character;
@@ -28,6 +30,7 @@ public class Spine() : ThePackCard(1, CardType.Attack,
 
     public override IEnumerable<CardKeyword> CanonicalKeywords =>
     [
+        CardKeyword.Retain,
         PackKeywords.Ward
     ];
 
@@ -36,7 +39,10 @@ public class Spine() : ThePackCard(1, CardType.Attack,
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
-        await CommonActions.CardAttack(this,play).Execute(choiceContext);
+        await CommonActions.CardAttack(this, play)
+            .WithHitVfxNode(target =>
+                NShivThrowVfx.Create(Owner.Creature, target, Colors.Yellow))
+            .Execute(choiceContext);
         if (Owner.PlayerCombatState != null)
         {
             var spines = Owner.PlayerCombatState.AllCards.OfType<Spine>();
