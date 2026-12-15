@@ -45,5 +45,8 @@
   "THEPACK-LAST_RESORT.title": "Last Resort",
 
   "THEPACK-CONDEMN.description": "#Enemy loses {CondemnPower:diff()} *Strength* this turn.\nShuffle 2 *Blights* into your *Draw* *Pile*.",
-  "THEPACK-CONDEMN.title": "Condemn"
+  "THEPACK-CONDEMN.title": "Condemn",
+
+  "THEPACK-NEEDLE_BURST.description": "#Add 2 *Spines*{IfUpgraded:show:*+*|} to your *Hand*.\nPlay all *Spines* in your *Draw* *Pile*.",
+  "THEPACK-NEEDLE_BURST.title": "Needle Burst"
 }
