@@ -1,5 +1,9 @@
 {
   "THEPACK-ECHO_POWER.description": "#Your next *Ward* will be played an additional time.",
   "THEPACK-ECHO_POWER.smartDescription": "#Your next *Ward* will be played [blue]{Amount}[/blue] additional time{Amount:plural:|s}.",
-  "THEPACK-ECHO_POWER.title": "Echo"
+  "THEPACK-ECHO_POWER.title": "Echo",
+
+  "THEPACK-POUCH_POWER.description": "#Increase the maximum *Hand* size.",
+  "THEPACK-POUCH_POWER.smartDescription": "#Increase the maximum *Hand* size by [blue]{Amount}[/blue].",
+  "THEPACK-POUCH_POWER.title": "Pouch"
 }

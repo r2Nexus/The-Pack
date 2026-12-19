@@ -45,5 +45,8 @@
   "THEPACK-CONDEMN.title": "Condemn",
 
   "THEPACK-NEEDLE_BURST.description": "#Add 2 *Spines*{IfUpgraded:show:*+*|} to your *Hand*.\nPlay all *Spines* in your *Draw* *Pile*.",
-  "THEPACK-NEEDLE_BURST.title": "Needle Burst"
+  "THEPACK-NEEDLE_BURST.title": "Needle Burst",
+
+  "THEPACK-POUCH.description": "#Increase maximum *Hand* size by {PouchPower:diff()}.",
+  "THEPACK-POUCH.title": "Pouch"
 }
