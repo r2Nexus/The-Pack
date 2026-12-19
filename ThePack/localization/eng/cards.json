@@ -26,9 +26,6 @@
   "THEPACK-SAVAGERY.description": "#Deal {Damage:diff()} damage {CalculatedHits:diff()} times.\nHits an additional time for each *Ward* in your *Hand*.",
   "THEPACK-SAVAGERY.title": "Savagery",
 
-  "THEPACK-EMPOWER.description": "#Deal {Damage:diff()} damage.\nGain *Vigor* equal to the damage dealt.",
-  "THEPACK-EMPOWER.title": "Empower",
-
   "THEPACK-ECHOES.description": "#Your next *Ward* will be played an additional {IfUpgraded:show:X+1|X} times.",
   "THEPACK-ECHOES.title": "Echoes",
 
