@@ -48,5 +48,8 @@
   "THEPACK-NEEDLE_BURST.title": "Needle Burst",
 
   "THEPACK-POUCH.description": "#Increase maximum *Hand* size by {PouchPower:diff()}.",
-  "THEPACK-POUCH.title": "Pouch"
+  "THEPACK-POUCH.title": "Pouch",
+
+  "THEPACK-CARVE.description": "#At the start of your turn, add {CarvePower:diff()} *Totem* to your *Hand*.",
+  "THEPACK-CARVE.title": "Carve"
 }

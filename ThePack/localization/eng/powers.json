@@ -5,5 +5,9 @@
 
   "THEPACK-POUCH_POWER.description": "#Increase the maximum *Hand* size.",
   "THEPACK-POUCH_POWER.smartDescription": "#Increase the maximum *Hand* size by [blue]{Amount}[/blue].",
-  "THEPACK-POUCH_POWER.title": "Pouch"
+  "THEPACK-POUCH_POWER.title": "Pouch",
+
+  "THEPACK-CARVE_POWER.description": "#At the start of your turn, add *Totem* to your *Hand*.",
+  "THEPACK-CARVE_POWER.smartDescription": "#At the start of your turn, add [blue]{Amount}[/blue] {Amount:plural:*Totem*|*Totems*} to your *Hand*.",
+  "THEPACK-CARVE_POWER.title": "Carve"
 }
